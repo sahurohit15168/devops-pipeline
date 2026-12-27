@@ -1,1 +1,9 @@
-# devops-pipeline
+# DevOps Pipeline
+
+A Jenkins CI/CD pipeline that tests, builds and deploys a Flask app with Docker.
+
+**Flow:** GitHub → Test (pytest) → Build (Docker) → Deploy (container)
+
+**Tools:** Python, Flask, Docker, Jenkins, Git
+
+Run `docker build -t devops-app .` and `docker run -p 5000:5000 devops-app`, then open http://localhost:5000
