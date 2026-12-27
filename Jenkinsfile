@@ -12,7 +12,7 @@ pipeline {
         }
         stage('Build') {
             steps {
-                sh 'docker build -t devops-app .'
+                sh 'docker build --network=host -t devops-app .'
             }
         }
         stage('Deploy') {
